@@ -1,27 +1,51 @@
-<h1 align="center">Hi 👋, I'm Saswataduity Bhuin</h1>
-<h3 align="center">A passionate frontend developer from West Bengal, India.</h3>
+<h1 align="center">Hi, I'm Saswataduity Bhuin</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=saswata2006&label=Profile%20views&color=0e75b6&style=flat" alt="saswata2006" /> </p>
+<p align="center"><strong>Software Engineering · Data Analytics · AI & Machine Learning</strong></p>
 
-- 🔭 I’m currently working on **My Portfolio**
+<p align="center">I build full-stack applications and data-driven tools, from shaping raw data and evaluating models to making the results useful in an interface.</p>
 
-- 🌱 I’m currently learning **Javascript,Python**
+<p align="center"><a href="https://github.com/Saswata2006">GitHub</a> · <a href="https://www.linkedin.com/in/saswataduity">LinkedIn</a> · <a href="mailto:saswatabhuin7279282@gmail.com">Email</a></p>
 
-- 📫 How to reach me **saswatabhuin7279282@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/saswata bhuin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="saswata bhuin" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/saswataduity bhuin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="saswataduity bhuin" height="30" width="40" /></a>
-<a href="https://instagram.com/call_me_saswata" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="call_me_saswata" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/saswataduity_bhuin_2006" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="saswataduity_bhuin_2006" height="30" width="40" /></a>
-</p>
+### About me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+I'm a Computer Science Engineering student with a minor in Finance. I enjoy working across the project lifecycle: designing full-stack systems, cleaning and analyzing data, evaluating machine learning models, and presenting findings clearly. I'm especially interested in problems where sound engineering and careful analysis meet.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saswata2006&show_icons=true&locale=en&layout=compact" alt="saswata2006" /></p>
+### Tech stack
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=saswata2006&show_icons=true&locale=en" alt="saswata2006" /></p>
+| Area | Technologies |
+| --- | --- |
+| Languages | Python · JavaScript · TypeScript · SQL |
+| Frontend | React · HTML · CSS · Tailwind CSS |
+| Backend | Node.js · Express.js |
+| Data stores & ORM | MySQL · MongoDB · Prisma ORM |
+| Analytics & visualization | Pandas · NumPy · DuckDB · Tableau · Matplotlib |
+| Machine learning | scikit-learn · XGBoost · PyTorch · SHAP · model evaluation |
+| Tools & cloud | Git · GitHub · VS Code · Streamlit · AWS fundamentals |
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=saswata2006&" alt="saswata2006" /></p>
+### Featured projects
+
+**[Fraud Risk Intelligence](https://github.com/Saswata2006/Fraud-Risk-Intelligence)** · [Live dashboard](https://credit-card-fraud-dec.streamlit.app/)  
+An educational credit card fraud detection prototype with chronological data splits, calibrated Random Forest scoring, Logistic Regression and XGBoost benchmarks, SHAP explanations, and a Streamlit interface. On the held-out test set: **89.83% precision**, **70.67% recall**, and **0.7917 average precision**.  
+`Python` · `scikit-learn` · `XGBoost` · `SHAP` · `DuckDB` · `Streamlit`
+
+**[Rapido Ride Analysis](https://github.com/Aniket-bit7/SectionA_G1_Rapido_Ride_Analysis)**  
+A team analytics project examining simulated Bangalore ride data to understand demand, cancellations, and revenue. The workflow covers cleaning and feature engineering, analysis, and Tableau dashboards; my documented contributions include ETL and visualization work.  
+`Python` · `Pandas` · `Tableau`
+
+**[ShopEase](https://github.com/Saswata2006/shop-ease)**  
+A full-stack e-commerce application connecting a React storefront to an Express API, with authentication and data access through Prisma. The frontend and backend are organized as separate applications.  
+`React` · `Tailwind CSS` · `Node.js` · `Express.js` · `Prisma`
+
+### Currently exploring
+
+Deep learning with PyTorch · applied AI and ML systems · backend engineering and APIs · data pipelines and analytics · cloud deployment and MLOps fundamentals.
+
+### GitHub activity
+
+My recent work and contributions are visible in my [GitHub activity](https://github.com/Saswata2006?tab=overview). I keep project READMEs focused on the problem, approach, and evidence behind each result.
+
+### Connect
+
+[GitHub](https://github.com/Saswata2006) · [LinkedIn](https://www.linkedin.com/in/saswataduity) · [Email](mailto:saswatabhuin7279282@gmail.com)
