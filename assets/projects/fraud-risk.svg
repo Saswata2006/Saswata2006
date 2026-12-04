@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" role="img">
+<rect width="1000" height="250" fill="#3D101D"/>
+<rect x="10" y="10" width="980" height="230" fill="none" stroke="#D4AF37" stroke-width="2"/>
+<rect x="22" y="22" width="956" height="206" fill="#521D2B" stroke="#E5AA55" stroke-opacity=".5"/>
+<path d="M60 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M98 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M136 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M174 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M212 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M250 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M288 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M326 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M364 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M402 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M440 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M478 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M516 50V200" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M55 50H510" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M55 80H510" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M55 110H510" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M55 140H510" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M55 170H510" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M55 200H510" stroke="#D4AF37" stroke-opacity=".16"/>
+<path d="M62 186C116 178 142 180 184 164S258 161 298 133S358 136 403 95S468 90 500 58" fill="none" stroke="#E5AA55" stroke-width="4"/>
+<circle cx="62" cy="186" r="5" fill="#267B79" stroke="#FFF0D2" stroke-width="2"/>
+<circle cx="184" cy="164" r="5" fill="#267B79" stroke="#FFF0D2" stroke-width="2"/>
+<circle cx="298" cy="133" r="5" fill="#267B79" stroke="#FFF0D2" stroke-width="2"/>
+<circle cx="403" cy="95" r="5" fill="#267B79" stroke="#FFF0D2" stroke-width="2"/>
+<circle cx="500" cy="58" r="5" fill="#267B79" stroke="#FFF0D2" stroke-width="2"/>
+<circle cx="426" cy="119" r="78" fill="#3D101D" stroke="#D4AF37" stroke-width="2"/>
+<path d="M426 63l51 20v43q-5 37-51 62q-46-25-51-62V83Z" fill="#164A41" stroke="#E5AA55" stroke-width="3"/>
+<path d="M402 123l17 16 33-39" fill="none" stroke="#FFF0D2" stroke-width="5"/>
+<path d="M556 52H938M556 193H938" stroke="#D4AF37" stroke-width="1"/>
+<text x="565" y="103" font-family="Georgia,serif" font-size="43" fill="#FFF0D2">Fraud Risk</text><text x="565" y="147" font-family="Georgia,serif" font-size="43" fill="#FFF0D2">Intelligence</text>
+<text x="565" y="179" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#E5AA55">EXPLAINABLE RISK · HUMAN REVIEW</text>
+</svg>
